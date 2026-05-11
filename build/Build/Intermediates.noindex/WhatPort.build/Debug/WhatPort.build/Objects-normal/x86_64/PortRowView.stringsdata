@@ -1,0 +1,152 @@
+{
+  "source": "/Users/start/Desktop/git/what-port/WhatPort/PortRowView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "브라우저에서 열기",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "저장된 포트",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "즐겨찾기 해제",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 20
+        }
+      },
+      {
+        "comment": "",
+        "key": "즐겨찾기 추가",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 20
+        }
+      },
+      {
+        "comment": "",
+        "key": ":%lld",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "Live",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 111
+        }
+      },
+      {
+        "comment": "",
+        "key": "Saved",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 111
+        }
+      },
+      {
+        "comment": "",
+        "key": "브라우저에서 열기",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 76
+        }
+      },
+      {
+        "comment": "",
+        "key": "localhost로 열기",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "127.0.0.1로 열기",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "이름·메모 편집",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "즐겨찾기 해제",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "즐겨찾기 추가",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 100
+        }
+      },
+      {
+        "comment": "",
+        "key": "포트 %lld 편집",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 122
+        }
+      },
+      {
+        "comment": "",
+        "key": "이름",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 125
+        }
+      },
+      {
+        "comment": "",
+        "key": "메모",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 128
+        }
+      },
+      {
+        "comment": "",
+        "key": "취소",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 134
+        }
+      },
+      {
+        "comment": "",
+        "key": "저장",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 137
+        }
+      }
+    ]
+  },
+  "version": 1
+}

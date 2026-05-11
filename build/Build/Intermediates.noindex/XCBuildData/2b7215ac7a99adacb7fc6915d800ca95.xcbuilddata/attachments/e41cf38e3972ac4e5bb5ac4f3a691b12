@@ -1,0 +1,89 @@
+{
+  "" : {
+    "diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPort-primary.dia",
+    "emit-module-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPort-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPort-primary-emit-module.dia",
+    "pch" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPort-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPort-primary.swiftdeps"
+  },
+  "/Users/start/Desktop/git/what-port/WhatPort/FavoritesStore.swift" : {
+    "const-values" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/FavoritesStore.swiftconstvalues",
+    "dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/FavoritesStore.d",
+    "diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/FavoritesStore.dia",
+    "index-unit-output-path" : "/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/FavoritesStore.o",
+    "llvm-bc" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/FavoritesStore.bc",
+    "object" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/FavoritesStore.o",
+    "swift-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/FavoritesStore.swiftdeps",
+    "swiftmodule" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/FavoritesStore~partial.swiftmodule"
+  },
+  "/Users/start/Desktop/git/what-port/WhatPort/Models.swift" : {
+    "const-values" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/Models.swiftconstvalues",
+    "dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/Models.d",
+    "diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/Models.dia",
+    "index-unit-output-path" : "/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/Models.o",
+    "llvm-bc" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/Models.bc",
+    "object" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/Models.o",
+    "swift-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/Models.swiftdeps",
+    "swiftmodule" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/Models~partial.swiftmodule"
+  },
+  "/Users/start/Desktop/git/what-port/WhatPort/PortListView.swift" : {
+    "const-values" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortListView.swiftconstvalues",
+    "dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortListView.d",
+    "diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortListView.dia",
+    "index-unit-output-path" : "/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortListView.o",
+    "llvm-bc" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortListView.bc",
+    "object" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortListView.o",
+    "swift-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortListView.swiftdeps",
+    "swiftmodule" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortListView~partial.swiftmodule"
+  },
+  "/Users/start/Desktop/git/what-port/WhatPort/PortRowView.swift" : {
+    "const-values" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortRowView.swiftconstvalues",
+    "dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortRowView.d",
+    "diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortRowView.dia",
+    "index-unit-output-path" : "/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortRowView.o",
+    "llvm-bc" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortRowView.bc",
+    "object" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortRowView.o",
+    "swift-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortRowView.swiftdeps",
+    "swiftmodule" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortRowView~partial.swiftmodule"
+  },
+  "/Users/start/Desktop/git/what-port/WhatPort/PortScanner.swift" : {
+    "const-values" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortScanner.swiftconstvalues",
+    "dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortScanner.d",
+    "diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortScanner.dia",
+    "index-unit-output-path" : "/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortScanner.o",
+    "llvm-bc" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortScanner.bc",
+    "object" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortScanner.o",
+    "swift-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortScanner.swiftdeps",
+    "swiftmodule" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortScanner~partial.swiftmodule"
+  },
+  "/Users/start/Desktop/git/what-port/WhatPort/PortViewModel.swift" : {
+    "const-values" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortViewModel.swiftconstvalues",
+    "dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortViewModel.d",
+    "diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortViewModel.dia",
+    "index-unit-output-path" : "/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortViewModel.o",
+    "llvm-bc" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortViewModel.bc",
+    "object" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortViewModel.o",
+    "swift-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortViewModel.swiftdeps",
+    "swiftmodule" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/PortViewModel~partial.swiftmodule"
+  },
+  "/Users/start/Desktop/git/what-port/WhatPort/WhatPortApp.swift" : {
+    "const-values" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPortApp.swiftconstvalues",
+    "dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPortApp.d",
+    "diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPortApp.dia",
+    "index-unit-output-path" : "/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPortApp.o",
+    "llvm-bc" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPortApp.bc",
+    "object" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPortApp.o",
+    "swift-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPortApp.swiftdeps",
+    "swiftmodule" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/WhatPortApp~partial.swiftmodule"
+  },
+  "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/start/Desktop/git/what-port/build/Build/Intermediates.noindex/WhatPort.build/Debug/WhatPort.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

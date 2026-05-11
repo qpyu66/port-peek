@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sw_vers)",
+      "Bash(xcodebuild -version)",
+      "Bash(swift --version)"
+    ]
+  }
+}
